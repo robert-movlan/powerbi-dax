@@ -1,0 +1,29 @@
+# Secrets — NEVER commit
+.env
+.env.local
+*.pem
+*.key
+
+# Token cache (also stored in home dir by default, but just in case)
+token_cache.bin
+.powerbi-dax/
+
+# Skill cache (local schema dumps, last query results)
+.cache/
+
+# Local DAX query files (personal/scratch queries)
+*.dax
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
